@@ -1,0 +1,20 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+
+# Model checkpoints and pickled vocabularies
+*.pt
+*.pth
+*.pkl
+
+# Environment secrets
+.env
+
+# Gradio cache
+gradio_cached_examples/
+flagged/
